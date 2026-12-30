@@ -1,6 +1,8 @@
 ECP 205-2026 Steel Design Applications
 Module 01 — Flexure v0.13.2
-Review 02, 30 December 2026
+Review 03, 30 December 2026
+
+Review 03 adds clickable website QR codes to the User Manual, Worked Examples Handbook and Quick Start Guide. Scan a code or visit https://sherifibrahim1968-star.github.io/ECP205-Steel-Design/ to open the site. The package includes PNG and SVG versions of the code.
 
 Changes from v0.13.1
 The Profile database control replaces Catalogue. Property exports omit Source and Reference. Users must verify dimensions and properties with the manufacturer. The 1,092 profiles retain their numerical values.
@@ -9,7 +11,7 @@ Verification
 Offline Edge comparison with v0.13.1 matched the reported moments and classifications for all 1,092 section selections under the tested inputs and the five companion examples. Capacity chart CSV results matched across 12 families. These comparisons are regression checks, not independent certification.
 
 Documents
-Use the enclosed v0.13.2 editions. The About tab links to the three v0.13.2 companion PDFs. Keep them beside the application. Review 02 changes no calculation code or section properties. The updated manual explains the Profile database on page 8 and CSV exports on page 20. The Quick Start Guide links to handbook page 19. Some PDF readers block local links.
+Use the enclosed v0.13.2 editions. The About tab links to the three v0.13.2 companion PDFs. Keep them beside the application. The application and its 1,092 section records are unchanged from Review 02. The updated manual explains the Profile database on page 8 and CSV exports on page 20. The Quick Start Guide links to handbook page 19. Some PDF readers block local links.
 
 Review status
-Do not publish this review copy. Confirm permissions for profile data, online hosting, forks and exports, together with any required attribution. Confirm the copyright holder, licensing contact and final publication address before public release.
+This edition is available for technical review. Third-party redistribution rights remain under review. See the licence and engineering disclaimer. Independently verify section properties and results before design use.

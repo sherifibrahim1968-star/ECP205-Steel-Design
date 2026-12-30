@@ -5,7 +5,9 @@
 Prof. Sherif Mohamed Ibrahim  
 Department of Structural Engineering, Ain Shams University
 
-**Internal review 02, 30 December 2026.** Public distribution is pending review of third-party rights.
+**Technical review 03, 30 December 2026.** [Open the website](https://sherifibrahim1968-star.github.io/ECP205-Steel-Design/) or [download the offline package](https://sherifibrahim1968-star.github.io/ECP205-Steel-Design/ECP205_Flexure_v0_13_2_Review_03.zip).
+
+The three companion PDFs contain clickable website QR codes. Download the code separately as [PNG](ECP205_Website_QR.png) or [SVG](ECP205_Website_QR.svg). Third-party redistribution rights remain under review.
 
 Extract the entire ZIP. Open [index.html](index.html) in a desktop browser. The application and documents work offline. Keep all three companion PDFs beside the HTML application for the About links and the Quick Start link to handbook page 19.
 
@@ -14,7 +16,7 @@ Extract the entire ZIP. Open [index.html](index.html) in a desktop browser. The 
 - [Worked Examples Handbook](ECP205_Flexural_Resistance_Collected_Worked_Examples_v0_13_2.pdf) — 142 pages, 100 cases and checks
 - [Copyright, licence and disclaimer](ECP205_Terms_v0_13_2.pdf) — 3 pages
 
-[Launch the calculator](ECP205_Flexure_App_v0_13_2.html) and use **Upload saved inputs** to open a file from Example_Inputs. Save your current calculation before loading another one.
+[Launch the calculator](https://sherifibrahim1968-star.github.io/ECP205-Steel-Design/ECP205_Flexure_App_v0_13_2.html) and use **Upload saved inputs** to open a file from Example_Inputs. Save your current calculation before loading another one.
 
 | File | Example | Design resistance or utilization |
 |---|---|---:|
