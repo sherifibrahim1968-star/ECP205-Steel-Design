@@ -1,0 +1,21 @@
+ECP 205-2026 Module 01 — Flexure v0.13.2
+Engineering disclaimer
+
+
+1   Scope of this calculation
+Module 01 supports selected LRFD flexural resistance and moment checks under ECP 205-2026, First Edition, July 2026, §§6.2–6.6 and §§6.9.1–6.9.2. Consult the v0.13.2 User Manual for supported sections, assumptions and limitations. Sections 6.7, 6.8, 6.9.3 and 6.9.4 are outside this release.
+
+A resistance value alone does not compare capacity with demand. A satisfactory utilization ratio applies only to the actions, assumptions and limit states checked. An incomplete or unsupported check provides no finding of adequacy.
+
+2   Before relying on a result
+The responsible engineer must establish the applicable code edition and amendments, load combinations, units, section data, steel grade, restraint conditions, unbraced lengths, compression side and hole geometry. Check the governing limit state and independently verify critical results against the governing provisions.
+
+Review any model assumptions separately. For example, selecting one flange for minor-axis bending does not establish that torsion from an eccentric lateral load can be neglected. Check any additional effects, including shear, axial force, stability, connections, fatigue and serviceability, wherever relevant.
+
+3   Professional responsibility and discrepancies
+A suitably qualified engineer must review and approve any design use. Worked examples illustrate specific cases and do not certify the software or a structure. The academic affiliation identifies the author. It implies no endorsement by Ain Shams University, the code issuer or any manufacturer.
+
+If a result conflicts with the applicable provisions or independent checks, stop relying on it until resolved. Record the version, inputs and discrepancy. Report it through the project’s issue tracker without posting confidential project details.
+
+4   Warranty and liability
+The materials are supplied as available. To the extent permitted by law, the rights holder gives no warranty of accuracy, completeness or fitness for a particular purpose and excludes liability for indirect losses arising from use. This limitation does not apply to fraud, gross negligence, liability for unlawful acts or any liability that cannot lawfully be excluded or limited.

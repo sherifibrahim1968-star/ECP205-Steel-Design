@@ -1,0 +1,46 @@
+Copyright and attribution
+
+Copyright notice
+© 2026 Prof. Sherif Mohamed Ibrahim. All rights reserved except as expressly licensed or permitted by law.
+
+ECP 205-2026 Steel Design Applications • Module 01 — Flexure • v0.13.2
+
+Department of Structural Engineering, Ain Shams University
+
+What the notice covers
+This notice covers original material in the application, Quick Start Guide, User Manual, Worked Examples Handbook and example inputs to the extent the named rights holder owns it. The licence on page 2 and engineering disclaimer on page 3 accompany this release.
+
+The code designation identifies the design reference. No ownership is claimed over engineering principles, mathematical methods, standards, third-party data or other independently owned material. Third-party terms continue to apply.
+
+How to give credit
+Keep the author, version, source credits and warnings visible on permitted copies and generated sheets. When reporting results separately, cite the application once in the report, course materials or accompanying record. Use the following citation.
+
+Ibrahim, S. M. (2026). ECP 205-2026 Steel Design Applications, Module 01 — Flexure (v0.13.2). Department of Structural Engineering, Ain Shams University.
+
+Short notice for the application and reports
+© 2026 Prof. Sherif Mohamed Ibrahim • Module 01 — Flexure v0.13.2
+
+Free for educational and professional use under the accompanying licence. Independently verify inputs and results before design use. A flexural check alone cannot establish structural safety. See the full engineering disclaimer.
+
+Educational and professional use licence
+
+1   Permission to use the release
+For the duration of the applicable copyright, the rights holder grants individuals and organisations worldwide a free, non-exclusive, non-transferable licence to use v0.13.2 and its accompanying materials on the following terms. This licence grants no right to sublicense the package.
+
+You may download, run and keep unmodified copies for your own use, including offline use and backups. An institution or firm may install these copies on its managed devices for its own students or staff. Keep the licence, credits and disclaimer with each installation.
+
+2   Teaching, research and paid work
+You may demonstrate the application, display the guides in class, reproduce worked calculations for study and use the software in research or paid engineering assignments. You may charge for teaching or professional services. You may not charge for access to the application itself.
+
+You may adapt the supplied example inputs, save and share project input files, and include generated tables, figures, results and calculation sheets in coursework, publications and client deliverables. Follow the attribution instructions on page 1. The rights holder claims no ownership of your project data. Obtain any necessary permission before sharing confidential data.
+
+3   Uses requiring prior written permission
+Except as allowed here, by applicable law or by the platform rights below, do not modify, translate or adapt the software or publications, extract and reuse protected code or catalogue compilations, remove notices, or distribute copies of the package or its components. Share the official link with colleagues and students.
+
+Prior written permission is also required to sell, rent, sublicense, mirror or host the application for others, bundle it with another product, or integrate its code into a commercial service. Request permission from the rights holder, identifying the material and intended use.
+
+4   Public repository and legal exceptions
+GitHub users retain the rights granted through GitHub’s applicable terms, including viewing and forking a public repository within GitHub. This licence grants no additional right to republish a fork elsewhere. Nothing here limits rights or exceptions that applicable law protects. All other rights remain reserved.
+
+
+See DISCLAIMER.txt and ECP205_Terms_v0_13_2.pdf for the accompanying disclaimer.
