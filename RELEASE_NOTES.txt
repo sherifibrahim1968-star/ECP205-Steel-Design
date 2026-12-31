@@ -1,7 +1,7 @@
-ECP 205-2026 · Module 01 · v0.13.3 · Technical review 01 · 31 December 2026
+ECP 205-2026 • Module 01 • Flexure v0.13.4
 
-Read BX_v0_13_3.html alongside the v0.13.2 PDFs. This addendum supersedes conflicting calculations. Recheck earlier results, particularly BX07, BX08 and BX10, which now exceed unity.
+Check earlier designs affected by the transition length for unequal flanges, the plastic moment cap before web interpolation or tension flange rupture with concurrent bending. See Verification_v0_13_4.html for the assumptions and numerical comparisons. Verify actual net-section stresses separately.
 
-The individual-flange interaction uses the governing major member strength in every direction. The §6.3 minor-axis interpolation uses the Eq. 6.15 capped plastic moment. Inputs remain compatible.
+The handbook contains 103 cases and checks. Its six case guides are on pages 3–8. The three new worked examples are on pages 150–152. The eight JSON files are in Example_Inputs.
 
-Offline Edge tests covered BX01–BX18, the two additional saved examples, 1,092 profile selections and 12 chart exports. Independent verification of design assumptions and results remains necessary. Third-party redistribution rights remain under review. See LICENSE.txt and DISCLAIMER.txt.
+The examples are limited checks. Verify section data, loading, assumptions and design results independently. The existing licence and disclaimer apply.
