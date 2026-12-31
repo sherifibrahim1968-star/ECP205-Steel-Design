@@ -1,7 +1,9 @@
-ECP 205-2026 • Module 01 • Flexure v0.13.4
+ECP 205-2026 · Module 01 · Flexure · v0.14.0
+31 December 2026 · Prof. Sherif Mohamed Ibrahim
+Department of Structural Engineering, Ain Shams University
 
-Check earlier designs affected by the transition length for unequal flanges, the plastic moment cap before web interpolation or tension flange rupture with concurrent bending. See Verification_v0_13_4.html for the assumptions and numerical comparisons. Verify actual net-section stresses separately.
+Open index.html after extracting the complete ZIP. Keep the three companion documents together with the application. For cross-document jumps, use a desktop PDF reader that supports relative PDF links. The QR codes open the project website.
 
-The handbook contains 103 cases and checks. Its six case guides are on pages 3–8. The three new worked examples are on pages 150–152. The eight JSON files are in Example_Inputs.
+The standalone HTML now uses a modular engineering core. Calculations and design scope are unchanged from v0.13.4. The application reads the same three saved input formats. Export your existing inputs before switching files, then load the saved JSON in the new version. The browser may keep local autosave separately for each file.
 
-The examples are limited checks. Verify section data, loading, assumptions and design results independently. The existing licence and disclaimer apply.
+The verification record includes all 103 handbook outcomes and eight examples, including the expected failed check in BX07. The three companion documents, links and printed examples have been updated. Shear, torsion and combined beam checks remain outside this release. Verify project inputs, properties and results independently. The existing licence and disclaimer continue to apply.
